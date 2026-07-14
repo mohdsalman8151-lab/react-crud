@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "name": "kubafag@mailinator.com",
+      "email": "lohakyqog@mailinator.com",
+      "address": "Corporis voluptas in",
+      "age": 234,
+      "phone": 7845124578,
+      "id": "MbMfzCYW_nc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
